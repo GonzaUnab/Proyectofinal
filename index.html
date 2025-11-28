@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OCN Store - Inicio</title>
+  <meta name="description" content="OCN Store - Tienda urbana: remeras, buzos, pantalones y accesorios." />
+  <meta name="keywords" content="OCN, moda urbana, remeras, buzos, zapatillas, ecommerce" />
+  <!-- Bootstrap (requisito del curso) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Tu CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>OCN Store</h1>
+    <div>
+      <button id="modo-toggle" aria-pressed="false" title="Alternar modo oscuro">🌙</button>
+      <a class="btn" href="carrito.html" aria-label="Ir al carrito">🛒 Carrito (<span id="contador">0</span>)</a>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#productos-section">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="inicio" class="hero" role="banner" aria-label="Presentación">
+      <h2>Moda Urbana • Edición Limitada</h2>
+      <p>Ropa diseñada para destacar.</p>
+    </section>
+
+    <section id="productos-section" class="container">
+      <h2>Productos</h2>
+
+      <div class="filtros" role="toolbar" aria-label="Filtros de categoría">
+        <button class="filtro" data-categoria="todos">Todos</button>
+        <button class="filtro" data-categoria="remera">Remeras</button>
+        <button class="filtro" data-categoria="pantalon">Pantalones</button>
+        <button class="filtro" data-categoria="buzo">Buzos</button>
+        <button class="filtro" data-categoria="campera">Camperas</button>
+        <button class="filtro" data-categoria="accesorio">Accesorios</button>
+        <button class="filtro" data-categoria="zapatillas">Zapatillas</button>
+      </div>
+
+      <div id="productos" class="productos-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="reseñas">
+      <h2>Reseñas</h2>
+      <div class="grid-reseñas">
+        <article class="review"><p>"La mejor calidad, volveré a comprar."</p><span>— Marcos</span></article>
+        <article class="review"><p>"Las remeras oversize están increíbles."</p><span>— Sofía</span></article>
+        <article class="review"><p>"Envío rápido y ropa de excelente calidad."</p><span>— Tomás</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 OCN Store • Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

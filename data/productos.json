@@ -1,0 +1,11 @@
+[
+  { "id": 1, "nombre": "Remera Oversize", "precio": 9000, "categoria": "remera", "img": "static/remera1.jpg", "img2": "static/remera1atras.jpg", "alt": "Remera oversize frontal" },
+  { "id": 2, "nombre": "Campera Urban", "precio": 18000, "categoria": "campera", "img": "static/campera.jpg", "img2": "static/camperaatras.jpg", "alt": "Campera urban" },
+  { "id": 3, "nombre": "Pantalón Cargo", "precio": 15000, "categoria": "pantalon", "img": "static/pantalon.jpg", "alt": "Pantalón cargo" },
+  { "id": 4, "nombre": "Buzo Classic", "precio": 12000, "categoria": "buzo", "img": "static/buzo.jpg", "alt": "Buzo classic" },
+  { "id": 5, "nombre": "Gorra Negra", "precio": 7000, "categoria": "accesorio", "img": "static/gorra.jpg", "alt": "Gorra negra" },
+  { "id": 6, "nombre": "Gorra Blanca", "precio": 7000, "categoria": "accesorio", "img": "static/gorra2.jpg", "alt": "Gorra blanca" },
+  { "id": 7, "nombre": "Remera Street", "precio": 8500, "categoria": "remera", "img": "static/remera2.jpg", "img2": "static/remera2atras.jpg", "alt": "Remera street" },
+  { "id": 8, "nombre": "Pantalón Slim", "precio": 13000, "categoria": "pantalon", "img": "static/pantalon.jpg", "alt": "Pantalón slim" },
+  { "id": 9, "nombre": "Zapatillas Urban", "precio": 20000, "categoria": "zapatillas", "img": "static/zapatillas.jpg", "alt": "Zapatillas urban" }
+]
